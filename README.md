@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/sarthak0805/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0940-distinct-subsequences-ii](https://github.com/sarthak0805/LeetCode-DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/sarthak0805/LeetCode-DSA/tree/master/1143-longest-common-subsequence) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sarthak0805/LeetCode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
